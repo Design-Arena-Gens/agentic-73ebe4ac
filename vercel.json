@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "agentic-73ebe4ac",
+  "crons": [
+    { "path": "/api/cron/dialer", "schedule": "*/5 * * * *" }
+  ]
+}

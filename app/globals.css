@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0b1220;
+  --foreground: #f8fafc;
+}
+
+html, body, #__next { height: 100%; }
+
+body {
+  color: var(--foreground);
+  background: radial-gradient(1200px 800px at 20% -20%, #0ea5e918 30%, transparent 60%),
+              radial-gradient(800px 600px at 120% 20%, #38bdf81f 20%, transparent 50%),
+              linear-gradient(180deg, #0b1220 0%, #0b1220 100%);
+}
+
+.container-max { max-width: 1100px; }
+
+.card {
+  @apply bg-white/5 border border-white/10 rounded-xl shadow-md shadow-black/20;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition-colors;
+}
+.btn-primary { @apply bg-brand text-white hover:bg-brand-dark; }
+.btn-secondary { @apply bg-white/10 text-white hover:bg-white/20; }
+
+.input {
+  @apply w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-brand;
+}
+
+.table {
+  @apply w-full text-left border-separate border-spacing-y-2;
+}
+.table thead th { @apply text-white/80 font-medium; }
+.table tbody tr { @apply card; }
+.table td, .table th { @apply px-4 py-3; }
